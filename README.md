@@ -1,5 +1,7 @@
 # Distribution Tooling for Helm
 
+**This is a fork of https://github.com/vmware-labs/distribution-tooling-for-helm prior to the license change**
+
 `dt`, is a set of utilities available in a standalone mode and as a Helm Plugin for making offline work with Helm charts easier. It is meant to be used for creating reproducible and relocatable packages for Helm charts that can be easily moved across registries without hassles. This is particularly useful for distributing Helm charts into air-gapped environments like those used by Federal governments.
 
 ## TL;DR
